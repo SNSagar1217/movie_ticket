@@ -1,0 +1,11 @@
+<!doctype html><html><body><h2>Movie Ticket Booking</h2>
+<form method=post>
+Customer Name:<input name=customer required><br>
+Movie:<select name=movie><option>Avengers</option><option>Inception</option><option>Interstellar</option></select><br>
+Seat:<input type=radio name=seat value=Regular checked>Regular<input type=radio name=seat value=VIP>VIP<br>
+Tickets:<input type=number name=tickets min=1 required><br>
+Comments:<br><textarea name=comments></textarea><br>
+<button name=action value="Book Ticket">Book Ticket</button>
+<button type=reset>Cancel Booking</button>
+<a href="/view">View Bookings</a>
+</form></body></html>
